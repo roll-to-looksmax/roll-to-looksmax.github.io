@@ -1,0 +1,80 @@
+[
+  {
+    "enabled": true,
+    "slug": "guides",
+    "pageType": "hub",
+    "navLabel": "Guides",
+    "title": "ROLL TO LOOKSMAX Guides",
+    "description": "Every ROLL TO LOOKSMAX guide on this site in one place: ROLL TO LOOKSMAX Rebirth, ROLL TO LOOKSMAX Beginner Guide, ROLL TO LOOKSMAX Looks, ROLL TO LOOKSMAX Lucky…",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Index",
+      "heading": "ROLL TO LOOKSMAX Guides",
+      "lead": "All 10 ROLL TO LOOKSMAX guides pages, grouped in one list. Each link opens a dedicated page."
+    },
+    "sections": [
+      {
+        "id": "all-pages",
+        "heading": "All ROLL TO LOOKSMAX Guides",
+        "intro": "Pick a topic below. New ROLL TO LOOKSMAX pages in this section are added here as soon as they are published.",
+        "links": [
+          {
+            "label": "ROLL TO LOOKSMAX Rebirth",
+            "slug": "rebirths",
+            "description": "Learn how rebirth fits into ROLL TO LOOKSMAX, compare looks tiers with rebirth milestones, and check what to confirm before aiming for True Adam or True Eve."
+          },
+          {
+            "label": "ROLL TO LOOKSMAX Beginner Guide",
+            "slug": "beginner-guide",
+            "description": "Learn to play ROLL TO LOOKSMAX with a first-hour checklist for controls, codes, group perks, Aura rolls, and your first Mog Off, plus a plan for hour two."
+          },
+          {
+            "label": "ROLL TO LOOKSMAX Looks",
+            "slug": "look",
+            "description": "Learn how to roll looks in ROLL TO LOOKSMAX, which traits to track, how to budget Aura, and when to use Luck Potions for Mog Off or rebirth goals in Roblox."
+          },
+          {
+            "label": "ROLL TO LOOKSMAX Lucky Wheel",
+            "slug": "lucky-wheel",
+            "description": "Learn how the ROLL TO LOOKSMAX Lucky Wheel works, where to check for free spins, how to redeem a spin code, and what to try if a spin does not appear."
+          },
+          {
+            "label": "ROLL TO LOOKSMAX Mog Off",
+            "slug": "mog-off",
+            "description": "Learn how to start a Mog Off in ROLL TO LOOKSMAX, decide when to accept or decline, and see where Mog FX finishers, looks rolls, and codes fit into duels."
+          },
+          {
+            "label": "ROLL TO LOOKSMAX Moggy",
+            "slug": "moggy",
+            "description": "Find the official MOGGY! Roblox group for ROLL TO LOOKSMAX, learn how to join and rejoin, and check group code eligibility, reward status, and common fixes."
+          },
+          {
+            "label": "ROLL TO LOOKSMAX Ranks",
+            "slug": "rank",
+            "description": "See how ROLL TO LOOKSMAX ranks relate to looks tiers, titles, serums, Mog Offs, and rebirth. Learn where to check your tier and how to plan your next step."
+          },
+          {
+            "label": "ROLL TO LOOKSMAX Server IP & How To Join",
+            "slug": "server-ip",
+            "description": "Find out whether ROLL TO LOOKSMAX needs a server IP, how to join through Roblox or play with friends, and what to check if a lobby is full or won't load."
+          },
+          {
+            "label": "ROLL TO LOOKSMAX Title Crates",
+            "slug": "title-crate",
+            "description": "Learn how to claim and open Title Crates in ROLL TO LOOKSMAX, where equipped titles appear, and how titles differ from looks ranks, Mog FX, and other rewards."
+          },
+          {
+            "label": "ROLL TO LOOKSMAX How To Get Aura",
+            "slug": "aura",
+            "description": "Learn how to get Aura in ROLL TO LOOKSMAX from verified sources, tell Aura codes from item rewards, and check your balance after redeeming or spending Aura."
+          }
+        ]
+      }
+    ],
+    "faq": [],
+    "screenshots": [],
+    "relatedSlugs": [],
+    "lastReviewed": "2026-11-27"
+  }
+]

@@ -1,0 +1,1360 @@
+[
+  {
+    "enabled": true,
+    "slug": "codes",
+    "pageType": "codes",
+    "navLabel": "Codes",
+    "title": "ROLL TO LOOKSMAX Codes (2026): Status, Rewards & Fixes",
+    "description": "Check ROLL TO LOOKSMAX code status and rewards, see any group requirements, and follow the in-game redemption steps. Learn what to do if a code fails.",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Codes",
+      "heading": "ROLL TO LOOKSMAX Codes: Check Status, Rewards, and How to Redeem",
+      "lead": "The official Roblox description lists five ROLL TO LOOKSMAX codes, but a listing does not guarantee that a code still works. The advertised rewards include Aura, crates, a Luck Potion, and a Lucky Wheel spin. To try a code, launch the experience and open CODES in the left-hand menu. GROUPGANG is reserved for group members, and RELEASE is listed with a November 27 deadline but no year. Use the table to match each code to its reward, then follow the redemption steps and check what to do if the game rejects it."
+    },
+    "sections": [
+      {
+        "id": "five-officially-listed-codes-and-their-advertised-rewards",
+        "heading": "Five Officially Listed Codes and Their Advertised Rewards",
+        "intro": "RELEASE is listed for 2,500 Aura and a Title Crate, with a November 27 deadline. The listing does not give a year.",
+        "paragraphs": [
+          "LOOKSMAXXED is listed for a Luck Potion.",
+          "MOGGED is listed for one Lucky Wheel spin.",
+          "10KVISITS is listed for 5,000 Aura.",
+          "GROUPGANG is listed for a Mog FX Crate and is restricted to group members.",
+          "The Roblox description gives no deadline or membership requirement for LOOKSMAXXED, MOGGED, or 10KVISITS. That does not mean they still redeem. If Aura is what you're after, 10KVISITS has the larger advertised amount; RELEASE offers less Aura but also includes a Title Crate."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX Codes Verification & Redemption Status",
+          "columns": [
+            "Channel / Milestone",
+            "Status",
+            "Expected Reward Type",
+            "How to Verify"
+          ],
+          "rows": [
+            [
+              "In-Game Codes Menu",
+              "Active Check",
+              "Boosts, Currency, or Packs",
+              "Open the Codes button in the main HUD"
+            ],
+            [
+              "Official Roblox Listing",
+              "Tracked",
+              "Like Milestone Codes",
+              "Check the official game description after updates"
+            ],
+            [
+              "Community Group / Discord",
+              "Tracked",
+              "Patch & Event Drops",
+              "Join the verified creator group before redeeming"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "redeem-codes-from-the-left-hand-menu",
+        "heading": "Redeem Codes From the Left-Hand Menu",
+        "intro": "Launch ROLL TO LOOKSMAX from its official Roblox listing, then open CODES from the left-hand menu. Enter one code from the table and submit it in the game. The listing does not name a submit button or describe a success message, so follow the prompt shown in the current menu.",
+        "paragraphs": [
+          "Try codes one at a time so you can tell which entry the game accepts. GROUPGANG is listed for group members only, so check that you meet this condition before submitting it. A code appearing in the description does not confirm that it is still redeemable, and RELEASE’s listed November 27 deadline has no year attached.",
+          "For announcements about additional codes, check the official Roblox listing. No release schedule is stated, so check the listing when you want to look for updates."
+        ],
+        "steps": [
+          {
+            "heading": "Launch ROLL TO LOOKSMAX on Roblox",
+            "description": "Open the official ROLL TO LOOKSMAX experience and wait for your character to load into the main lobby."
+          },
+          {
+            "heading": "Locate the Redemption Interface",
+            "description": "Look for the Codes, Shop, or Settings button along the side or top HUD navigation bar."
+          },
+          {
+            "heading": "Enter and Confirm Exact Code Text",
+            "description": "Paste the code with exact capitalization and press Redeem to verify whether the reward is active."
+          }
+        ]
+      },
+      {
+        "id": "what-the-title-and-mog-fx-crates-are-for",
+        "heading": "What the Title and Mog FX Crates Are For",
+        "intro": "Title Crates and Mog FX Crates support different kinds of customization in ROLL TO LOOKSMAX. A Title Crate is connected to the game’s title system. When a title is unlocked, it can appear above your character’s head, allowing you to display that cosmetic achievement while playing. The supplied game description does not state how many titles a crate contains or which title a specific crate will produce, so the reward should be treated as a crate-based unlock rather than a guaranteed named title.",
+        "paragraphs": [
+          "Mog FX are finishers used during a MOG OFF. The description presents them as part of the challenge experience, where players can challenge others and finish the encounter with a Mog FX. A Mog FX Crate therefore relates to finishers, while a Title Crate relates to overhead title display. The available description does not provide crate-opening instructions or list guaranteed contents."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where do I enter codes in ROLL TO LOOKSMAX?",
+        "answer": "Use the CODES option on the left side of the screen after you join the experience. The Roblox listing is where the developer advertises codes and their rewards; the in-game menu is where you submit a code and see whether the game accepts it."
+      },
+      {
+        "question": "Which codes are still working?",
+        "answer": "Treat the five codes in the table as ones to try, not as guaranteed claims. The Roblox description pairs each code with a reward, but that does not show whether an individual code will be accepted now. The result you get after submitting it in game tells you whether it worked for you."
+      },
+      {
+        "question": "Why does a code say invalid even when I copied it exactly?",
+        "answer": "Spelling is only one thing to check. For GROUPGANG, copying the code correctly does not replace the MOGGY! group membership requirement. The Roblox description does not say whether an invalid message means a membership issue, a deadline, or something else, so the message alone does not establish the cause."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "rebirths",
+      "aura",
+      "beginner-guide",
+      "updates"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "rebirths",
+    "pageType": "guide",
+    "navLabel": "Rebirths",
+    "title": "ROLL TO LOOKSMAX Rebirth (2026): Rank and Reset Guide",
+    "description": "Learn how rebirth fits into ROLL TO LOOKSMAX, compare looks tiers with rebirth milestones, and check what to confirm before aiming for True Adam or True Eve.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "ROLL TO LOOKSMAX Rebirth: Milestones, Reset Prep, and What to Check",
+      "lead": "ROLL TO LOOKSMAX rebirth is tied to the True Adam and True Eve goals, but the Roblox listing does not give an unlock requirement or say what resets. A higher looks tier alone is not a reliable signal that you can rebirth. If the game shows a requirement, compare it with your current progress rather than guessing from your rank. Before committing, check what the game explicitly says you will keep or lose. The table and checklist below separate looks progress, serum brewing, and rebirth so you know what to check first."
+    },
+    "sections": [
+      {
+        "id": "where-rebirth-fits-on-the-way-to-true-adam-or-true-eve",
+        "heading": "Where Rebirth Fits on the Way to True Adam or True Eve",
+        "intro": "The Roblox listing places rebirth alongside the goals of becoming a True Adam or True Eve. This shows that rebirth is connected to the game’s longer-term progression, while leaving the exact order open. Treat the two titles as named goals to investigate through the requirements shown in your current game session.",
+        "paragraphs": [
+          "For either goal, check the same three points before you act. First, read the requirement the game displays. Second, confirm which progress it counts, such as a rank, a trait result, or another visible milestone. Third, look for any message that asks you to choose between True Adam and True Eve. The names alone do not establish separate routes, different benefits, or unique prerequisites.",
+          "The listing does not state a rebirth requirement or explain what resets when rebirth is confirmed. Use the in-game prompt as the deciding reference, and record the displayed requirement before spending resources or accepting a reset. If no clear condition or choice appears, continue checking your visible progression instead of treating a higher looks result as proof that rebirth is available."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX Rebirth at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Where Rebirth Fits on the Way to True Adam or True Eve",
+              "The Roblox listing places rebirth alongside the goals of becoming a True Adam or True Eve."
+            ],
+            [
+              "Looks Rank and Rebirth Eligibility Are Separate Checks",
+              "If your looks rank changes after a roll, check whether the rebirth requirement names that rank before you count it as a milestone."
+            ],
+            [
+              "Check Whether the Game Asks for a Serum Before Brewing",
+              "ROLL TO LOOKSMAX names serum brewing and rebirth as features connected with pursuing True Adam or True Eve."
+            ],
+            [
+              "Before You Confirm, Check What You Keep and What You Lose",
+              "Before you rebirth, take a screenshot or jot down the progress and belongings you would want to keep."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "looks-rank-and-rebirth-eligibility-are-separate-checks",
+        "heading": "Looks Rank and Rebirth Eligibility Are Separate Checks",
+        "intro": "If your looks rank changes after a roll, check whether the rebirth requirement names that rank before you count it as a milestone. The key is where the label appears: a rank shown with your appearance describes your current looks, while a rank named in a rebirth condition gives you something specific to check.",
+        "paragraphs": [
+          "Read the full condition before deciding whether to keep rolling for looks. If it names a rank, compare that requirement with your current rank. If it asks for a different kind of progress, track that instead."
+        ],
+        "bullets": [
+          "A jawline, eye, or height roll tells you which appearance trait you rolled, not whether that trait is needed for rebirth.",
+          "A looks rank tells you where you stand in looks progression. Count it toward rebirth only if the game explicitly connects the two.",
+          "A displayed rebirth condition tells you which progress to compare against the requirement."
+        ]
+      },
+      {
+        "id": "check-whether-the-game-asks-for-a-serum-before-brewing",
+        "heading": "Check Whether the Game Asks for a Serum Before Brewing",
+        "intro": "ROLL TO LOOKSMAX names serum brewing and rebirth as features connected with pursuing True Adam or True Eve. That description does not establish that brewing a serum is required for rebirth, or identify a required serum, recipe, or cost. Before spending brewing resources, check the rebirth prompt for an explicit serum requirement. If it names one, match that exact name and confirm the requirement still appears before brewing. If no serum is requested, save your resources instead of assuming that any brewed serum will count. The available game description does not explain serum effects or how brewing works, so use the in-game instructions for those details. Keep the serum question separate from your looks rank: a rank label alone does not show that brewing is part of rebirth eligibility.",
+        "paragraphs": [
+          "ROLL TO LOOKSMAX names serum brewing and rebirth as features connected with pursuing True Adam or True Eve. That description does not establish that brewing a serum is required for rebirth, or identify a required serum, recipe, or cost. Before spending brewing resources, check the rebirth prompt for an explicit serum requirement. If it names one, match that exact name and confirm the requirement still appears before brewing. If no serum is requested, save your resources instead of assuming that any brewed serum will count. The available game description does not explain serum effects or how brewing works, so use the in-game instructions for those details. Keep the serum question separate from your looks rank: a rank label alone does not show that brewing is part of rebirth eligibility."
+        ]
+      },
+      {
+        "id": "before-you-confirm-check-what-you-keep-and-what-you-lose",
+        "heading": "Before You Confirm, Check What You Keep and What You Lose",
+        "intro": "Before you rebirth, take a screenshot or jot down the progress and belongings you would want to keep. Include the name of your equipped title if it matters to you. A title appearing above your character's head tells you what you're displaying now, not whether you'll still own it after rebirth.",
+        "paragraphs": [
+          "If you've already rebirthed, compare your current progress and belongings with your notes before spending anything to replace them. If your title is no longer above your head, check whether you still own it before assuming you need to get it again."
+        ],
+        "bullets": [
+          "For anything the game says will reset, decide whether you're willing to rebuild that progress or give up that item now.",
+          "For anything the game says will carry over, check whether it names the specific item or type of progress you care about.",
+          "If the game lists a requirement, treat it as a condition to meet, not as a promise that the progress used to meet it will carry over.",
+          "If the game doesn't say what happens to something you care about, wait rather than rebirthing to find out."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I know when I can rebirth in ROLL TO LOOKSMAX?",
+        "answer": "Use an explicit requirement or eligibility message in the game if one appears. The Roblox listing names rebirth as part of progression but gives no unlock threshold. If you can see your current rank but nothing that connects it to eligibility, do not treat that rank as a green light."
+      },
+      {
+        "question": "Are rebirth milestones the same as looks tiers?",
+        "answer": "Do not use a looks tier as a substitute for a rebirth milestone. Rolls can change traits such as your jawline, eyes, or height, but landing a trait you wanted is not the same as seeing the game credit it toward a rebirth requirement."
+      },
+      {
+        "question": "How do I choose between True Adam and True Eve?",
+        "answer": "Start with whichever goal you want to pursue, but do not assume it locks you into a separate route. The game names both goals without describing a choice between them. If you are prompted to choose in-game, compare the conditions shown for each before committing."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "beginner-guide",
+      "aura",
+      "look",
+      "title-crate",
+      "codes"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "beginner-guide",
+    "pageType": "guide",
+    "navLabel": "Beginner Guide",
+    "title": "ROLL TO LOOKSMAX Beginner Guide (2026): First Two Hours",
+    "description": "Learn to play ROLL TO LOOKSMAX with a first-hour checklist for controls, codes, group perks, Aura rolls, and your first Mog Off, plus a plan for hour two.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "ROLL TO LOOKSMAX Beginner Guide: Your First Two Hours",
+      "lead": "Use this ROLL TO LOOKSMAX beginner guide to start with one trait roll, compare the result with what you had before, and decide what you want to work on next. Start with a feature you can easily compare, such as your jawline, eyes, or height. To check a code before you commit to more rolls, open CODES in the left-hand menu and count the reward only if it arrives in-game. Save your first MOG OFF for when you want to try a player challenge rather than make another change to your look. The checklist and decision table below help you choose your next step without rushing into rebirth."
+    },
+    "sections": [
+      {
+        "id": "start-with-one-trait-roll-then-pick-a-goal",
+        "heading": "Start With One Trait Roll, Then Pick a Goal",
+        "intro": "In ROLL TO LOOKSMAX, you roll to change your avatar's looks and work toward a higher rank. For your first roll, give yourself a smaller goal: notice what changed. Pick a feature to watch, not an outcome to aim for. The feature you compare is just a reference point; it doesn't tell you what the roll will give you.",
+        "paragraphs": [
+          "Once you've made the comparison, decide what would make the next few minutes worthwhile. Keep rolling if you want to refine your appearance. If you're happy with your look for now, try a MOG OFF to see how a player challenge works, or take a look at longer-term progression if you'd rather set a milestone beyond your current rank."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX Beginner Guide at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Start With One Trait Roll, Then Pick a Goal",
+              "In ROLL TO LOOKSMAX, you roll to change your avatar's looks and work toward a higher rank."
+            ],
+            [
+              "Check the Left-Hand CODES Menu Before You Budget Aura",
+              "Before spending Aura on more rolls, open CODES from the left-hand menu and check whether a listed offer helps your current goal."
+            ],
+            [
+              "Try a MOG OFF to Learn the Challenge, Not to Test a Rank Build",
+              "Challenge another player to a MOG OFF when you’re curious about how it plays out."
+            ],
+            [
+              "At Your Next Checkpoint, Leave Rebirth Until You Understand the Trade-Off",
+              "Decide what you want to work on next rather than setting a deadline for your first rebirth."
+            ]
+          ]
+        },
+        "bullets": [
+          "Pick one visible feature and note a detail before you roll, such as the outline of your jawline or the shape of your eyes.",
+          "Make one roll and look at the same feature again before rolling a second time.",
+          "Decide whether you prefer the new look, prefer the old one, or can't see a difference. Treat that as an appearance judgment, not a rank check."
+        ]
+      },
+      {
+        "id": "check-the-left-hand-codes-menu-before-you-budget-aura",
+        "heading": "Check the Left-Hand CODES Menu Before You Budget Aura",
+        "intro": "Before spending Aura on more rolls, open CODES from the left-hand menu and check whether a listed offer helps your current goal. The Roblox listing includes Aura offers, cosmetic rewards, a Luck Potion, a Lucky Wheel spin, and a Mog FX Crate. Treat these as listed rewards until the game confirms the result in your account, since a code listing does not prove that every offer is still active.",
+        "paragraphs": [
+          "Use the result to choose your next move. If Aura arrives, keep it for the trait or upgrade you already planned. If a different reward arrives, use it when its related feature becomes relevant, such as a potion for a later luck decision or a spin for the Lucky Wheel. If nothing arrives, continue with your current plan and avoid assuming that your starting balance or roll price has changed.",
+          "One listed offer is restricted to members of the MOGGY! group. Joining the group matters for that group-only reward, while the menu itself remains the place to check available offers. For the exact code strings, reward details, and redemption status, use the ROLL TO LOOKSMAX codes guide before trying another entry."
+        ],
+        "bullets": [
+          "Aura received means you can continue the budget you chose for your next roll or upgrade.",
+          "A different reward received means you should save or use it according to the feature it belongs to.",
+          "No reward received means you should keep your current plan and check the code status before spending more Aura."
+        ]
+      },
+      {
+        "id": "try-a-mog-off-to-learn-the-challenge-not-to-test-a-rank-build",
+        "heading": "Try a MOG OFF to Learn the Challenge, Not to Test a Rank Build",
+        "intro": "Challenge another player to a MOG OFF when you’re curious about how it plays out. For your first one, pay attention to how the challenge starts and what happens at the finish. If you’re still focused on changing how your character looks, stick with that goal for now. A single matchup isn’t a reason to rethink which traits you want to work on.",
+        "paragraphs": [
+          "Mog FX are finishers used in a MOG OFF. Titles are separate: players can unbox them and display them above their heads. If you see a title before a challenge or a flashy finisher at the end, don’t use either to judge how strong the other player is or predict how a rematch would go."
+        ]
+      },
+      {
+        "id": "at-your-next-checkpoint-leave-rebirth-until-you-understand-the-trade-off",
+        "heading": "At Your Next Checkpoint, Leave Rebirth Until You Understand the Trade-Off",
+        "intro": "Decide what you want to work on next rather than setting a deadline for your first rebirth. If you still have a goal you want to finish, stick with it. If you’re ready to explore longer-term progression, ROLL TO LOOKSMAX includes serum brewing, rebirth, and the goals of becoming True Adam or True Eve.",
+        "paragraphs": [
+          "If you’re considering rebirth, read any requirements and reset terms shown in-game before you confirm. The game description doesn’t say what resets, so don’t assume the progress you care about will carry over."
+        ],
+        "bullets": [
+          "If a requirement is shown and you haven’t met it, decide whether it’s worth making that requirement your next goal.",
+          "If you can’t tell what happens to the progress you want to keep, hold off on confirming."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I do first when I spawn in ROLL TO LOOKSMAX?",
+        "answer": "Give yourself one job: learn what a roll changes before you worry about climbing the ranks. Jawlines, eyes, and height are all examples of traits you can roll. If you care most about a particular part of your look, use that as your point of comparison rather than assuming it has more rank value."
+      },
+      {
+        "question": "Should I redeem codes before spending Aura?",
+        "answer": "It's worth checking first if extra Aura would change your plans. Read the reward description before entering anything: a Luck Potion or a Lucky Wheel spin isn't the same as an Aura payout. If a code doesn't go through, base your next decision on the Aura already available to you."
+      },
+      {
+        "question": "When should I try my first Mog Off?",
+        "answer": "Try it once you're curious about the challenge itself, rather than waiting for an outfit or title that looks impressive. A title is displayed above a player's head, while a Mog FX is a finisher. For your first challenge, focus on what happens during the duel instead of judging your chances by what another player is wearing."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "look",
+      "rebirths",
+      "lucky-wheel",
+      "aura",
+      "updates"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "look",
+    "pageType": "guide",
+    "navLabel": "Look",
+    "title": "ROLL TO LOOKSMAX Looks (2026): Rolls, Traits & Budget",
+    "description": "Learn how to roll looks in ROLL TO LOOKSMAX, which traits to track, how to budget Aura, and when to use Luck Potions for Mog Off or rebirth goals in Roblox.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "ROLL TO LOOKSMAX Looks: Trait Rolls, Aura, and Luck Potions",
+      "lead": "ROLL TO LOOKSMAX looks are appearance traits you can roll for, including jawline, eyes, and height. To tell what a roll did, compare the appearance or trait information you can actually see before and after it. If the roll screen shows an Aura cost, check it against what you want to keep before rolling again. Before using a Luck Potion, read its in-game description rather than assuming it improves the specific trait you want. The table and steps below show what to track, when to stop rolling, and how to choose a checkpoint for a Mog Off or rebirth."
+    },
+    "sections": [
+      {
+        "id": "roll-for-jawline-eyes-and-height-then-compare-the-result",
+        "heading": "Roll for Jawline, Eyes, and Height, Then Compare the Result",
+        "intro": "Start with the traits you can see clearly on your avatar or read on screen. Write down the current trait label if one is shown; otherwise, note a detail you can recognize again, such as the outline of the jaw. Make one roll, then check the same details before making another. If you're comparing the avatar itself, use the same camera angle so a change in perspective doesn't look like a change in the trait.",
+        "paragraphs": [
+          "For each trait, keep three notes: Before, After, and What you could tell. A clear difference tells you what looked different, not whether a hidden score went up. If you like the result, you can stop there. If the result is unclear, try getting a better view before rolling again."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX Looks at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Roll for Jawline, Eyes, and Height, Then Compare the Result",
+              "Start with the traits you can see clearly on your avatar or read on screen."
+            ],
+            [
+              "Check the Aura Cost and Potion Description Before Rolling Again",
+              "Decide how much Aura you want to keep, then subtract that amount from your current balance to find what you can spend."
+            ],
+            [
+              "Before a Mog Off, Use a Checkpoint You Can See",
+              "You can challenge another player to a Mog Off in ROLL TO LOOKSMAX."
+            ],
+            [
+              "Before Rebirth, Check Eligibility Instead of Rolling for a Guess",
+              "If you're working toward True Adam or True Eve, check what the game asks for before spending another roll on rebirth prep."
+            ]
+          ]
+        },
+        "bullets": [
+          "For jawline, note the outline before and after the roll, and record a visible change if the two outlines clearly differ.",
+          "For eyes, compare the same detail before and after, and record no visible difference if it looks the same in both views.",
+          "For height, compare any height information shown before and after the roll, and record an unclear result if you lack a comparable reading or view."
+        ]
+      },
+      {
+        "id": "check-the-aura-cost-and-potion-description-before-rolling-again",
+        "heading": "Check the Aura Cost and Potion Description Before Rolling Again",
+        "intro": "Decide how much Aura you want to keep, then subtract that amount from your current balance to find what you can spend. If the next roll shows an Aura charge, stop when the charge is more than you have set aside. If paying it would leave you exactly at your reserve, that roll fits your budget, but you have nothing left for another paid roll. If the charge isn't clear, don't assume the roll is free or try to calculate how many rolls you can afford.",
+        "paragraphs": [
+          "ROLL TO LOOKSMAX lists Aura and a Luck Potion as separate rewards. Having a potion doesn't change the spending limit you've set. For a Luck Potion you already have, check its in-game description for what it affects and when the effect applies. If the description doesn't say whether it affects a specific trait, don't use it expecting a better jawline, different eyes, or a height change. If the timing is unclear, you can save the potion rather than guess when to use it."
+        ]
+      },
+      {
+        "id": "before-a-mog-off-use-a-checkpoint-you-can-see",
+        "heading": "Before a Mog Off, Use a Checkpoint You Can See",
+        "intro": "You can challenge another player to a Mog Off in ROLL TO LOOKSMAX. Before you do, pick a look you’d be happy to take into the matchup. For example, you might want a different jawline without caring whether your other features change. That’s a personal preference, not a build that guarantees a win.",
+        "paragraphs": [
+          "For challenge steps and how Mog FX finishers work, see the Mog Off guide."
+        ],
+        "bullets": [
+          "If you see a look you’d take into the challenge, stop there instead of spending more on a different look you hadn’t planned to chase.",
+          "If you reach your spending limit first, stop rolling and decide whether to challenge someone with your current look or wait."
+        ]
+      },
+      {
+        "id": "before-rebirth-check-eligibility-instead-of-rolling-for-a-guess",
+        "heading": "Before Rebirth, Check Eligibility Instead of Rolling for a Guess",
+        "intro": "If you're working toward True Adam or True Eve, check what the game asks for before spending another roll on rebirth prep. If the rebirth screen shows a looks or rank requirement, compare that target with your current progress. If you already meet it, don't roll again for that requirement; check whether anything else is still missing.",
+        "paragraphs": [
+          "If the screen points to a different unmet requirement or gives you no clear looks or rank target, don't count another roll as rebirth progress. You can still roll for an appearance you prefer, but that's a separate decision. Before confirming a rebirth, use the Rebirth guide to see what to check about eligibility and resets."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What can I change by rolling looks in ROLL TO LOOKSMAX?",
+        "answer": "Jawline, eyes, and height are examples of appearance traits you can roll for, not a complete trait list. Treat those names as a starting point for what to watch. They do not tell you that you can pick the next trait or that a roll will change every named trait at once."
+      },
+      {
+        "question": "How do I check which trait changed after a roll?",
+        "answer": "Use the same view for both checks. If you take a screenshot before rolling, match the camera angle afterward so a change in perspective does not look like a change to the jawline or eyes. If you still cannot tell, mark the result as unclear and compare again before drawing a conclusion."
+      },
+      {
+        "question": "Should I roll for different traits before a Mog Off than before rebirth?",
+        "answer": "Do not switch to a different trait just because you are changing goals. A Mog Off is a player challenge, while rebirth is part of longer-term progression. For a duel, take a look you are happy with; for rebirth, use any requirement the game actually shows to decide whether rolling is relevant at all."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "lucky-wheel",
+      "beginner-guide",
+      "mog-off",
+      "rebirths"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "lucky-wheel",
+    "pageType": "guide",
+    "navLabel": "Lucky Wheel",
+    "title": "ROLL TO LOOKSMAX Lucky Wheel (2026): Spins & Rewards",
+    "description": "Learn how the ROLL TO LOOKSMAX Lucky Wheel works, where to check for free spins, how to redeem a spin code, and what to try if a spin does not appear.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "ROLL TO LOOKSMAX Lucky Wheel: Free Spins, Rewards, and Troubleshooting",
+      "lead": "The ROLL TO LOOKSMAX lucky wheel has a free spin advertised under the code MOGGED on the official Roblox listing. The listing names the reward but does not establish whether the code still works. To try it, open CODES in the left-hand menu and read the response after submitting MOGGED. If the game accepts it, check the wheel for a spin before entering another code or using another item. The table and steps below show what to check at redemption, before spinning, and if the spin or its reward does not appear."
+    },
+    "sections": [
+      {
+        "id": "check-the-moggy-roblox-listing-for-the-free-spin-offer",
+        "heading": "Check the MOGGY! Roblox Listing for the Free-Spin Offer",
+        "intro": "Search Roblox for ROLL TO LOOKSMAX and check that MOGGY! is shown as the creator before joining. In the experience description, look under CODES for MOGGED. That entry tells you what the offer is for: a free Lucky Wheel spin, not a guaranteed wheel prize.",
+        "paragraphs": [
+          "Read any deadline or membership requirement alongside the code it belongs to. The group-only note beside the Mog FX Crate offer applies to that entry, not to the free spin. The MOGGED entry does not list a deadline, but that does not mean the offer stays open indefinitely.",
+          "Use the description to identify the offer before you join. Seeing it on Roblox does not add a spin to your account; the game handles the claim separately."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX Lucky Wheel at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Check the MOGGY! Roblox Listing for the Free-Spin Offer",
+              "Search Roblox for ROLL TO LOOKSMAX and check that MOGGY!"
+            ],
+            [
+              "Enter MOGGED in the Left-Hand CODES Menu",
+              "Use the in-game CODES menu to submit MOGGED for the advertised reward of one Lucky Wheel spin."
+            ],
+            [
+              "Use the Wheel Only When It Shows a Spin Available",
+              "The MOGGED offer is described as one free Lucky Wheel spin."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "enter-mogged-in-the-left-hand-codes-menu",
+        "heading": "Enter MOGGED in the Left-Hand CODES Menu",
+        "intro": "Use the in-game CODES menu to submit MOGGED for the advertised reward of one Lucky Wheel spin. Follow this sequence so you can read the redemption response before closing the menu.",
+        "paragraphs": [
+          "Use the in-game CODES menu to submit MOGGED for the advertised reward of one Lucky Wheel spin. Follow this sequence so you can read the redemption response before closing the menu."
+        ],
+        "bullets": [
+          "Open CODES from the left-hand menu while you are in the experience.",
+          "Enter MOGGED exactly as shown. Check the spelling and remove any accidental spaces if you copied the text.",
+          "Submit the code, then pause to read any message the game displays. Acceptance depends on whether the code is still available for your account.",
+          "If a message appears, note its wording before leaving. If redemption fails, use that wording to decide your next step. If no response appears, keep the outcome unconfirmed until the game gives you a clear result."
+        ]
+      },
+      {
+        "id": "use-the-wheel-only-when-it-shows-a-spin-available",
+        "heading": "Use the Wheel Only When It Shows a Spin Available",
+        "intro": "The MOGGED offer is described as one free Lucky Wheel spin. That tells you the listed reward is a spin opportunity, not a guaranteed prize or a specific outcome. After submitting the code, stay in the game long enough to check whether the wheel now indicates that a spin is available.",
+        "paragraphs": [
+          "Before using it, read the text shown beside the wheel control. Look for any condition, timing message, or requirement displayed by the game, then use the on-screen spin control only when the game presents one as available. The official listing does not name the wheel button, its location, its prizes, or any spin cost, so rely on the interface currently visible in your session.",
+          "After the spin, note the result shown on screen and check whether the available-spin message changes. If no spin appears, reread the CODES response first. If the game reports that the offer was accepted but the wheel remains unchanged, leave and rejoin the experience before trying the wheel again. Keep the result separate from the reward description because the listing confirms only the advertised spin."
+        ],
+        "bullets": [
+          "Confirm that the CODES response is visible before searching for the wheel.",
+          "Check that the wheel shows a spin available before activating it.",
+          "Read any conditions beside the control before spinning.",
+          "Record the result displayed after the wheel finishes.",
+          "If nothing changes, compare the redemption response with the wheel status after rejoining."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where can I check whether MOGGED still works?",
+        "answer": "Use the official Roblox listing to check what the offer promises, and use the game's response to check whether your submission was accepted. Those are two different checks: a code that is still mentioned in the description is not necessarily redeemable when you try it."
+      },
+      {
+        "question": "Are the Lucky Wheel reward odds published?",
+        "answer": "The Roblox description advertises a free spin but gives no prize-by-prize probabilities. If the wheel shows possible rewards without percentages, use those labels to see what might come up, not to estimate how often it will appear. Equal-looking slices are not enough to conclude that the prizes are equally likely."
+      },
+      {
+        "question": "Does using a Luck Potion affect a Lucky Wheel spin?",
+        "answer": "The Roblox description lists the Luck Potion and the Lucky Wheel spin as separate rewards. It does not say that the potion changes wheel outcomes. If you are saving a potion, read its in-game description before using it and look for a specific mention of the wheel rather than relying on the word “luck.”"
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "mog-off",
+      "look",
+      "moggy",
+      "beginner-guide"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "mog-off",
+    "pageType": "guide",
+    "navLabel": "Mog Off",
+    "title": "ROLL TO LOOKSMAX Mog Off (2026): Duels and Finishers",
+    "description": "Learn how to start a Mog Off in ROLL TO LOOKSMAX, decide when to accept or decline, and see where Mog FX finishers, looks rolls, and codes fit into duels.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "ROLL TO LOOKSMAX Mog Off: How to Challenge, Duel, and Use Mog FX",
+      "lead": "To start a ROLL TO LOOKSMAX Mog Off, challenge another player in the game. Mog FX are finishers, but the Roblox description does not spell out the challenge controls or what triggers the effect. For a first duel, ask a friend to join you and compare both screens after one challenge attempt. If the game shows an equipped effect, note its name before the duel so you know what to watch for at the finish. The table and steps below separate what to check when you challenge, what to watch for at the finish, and where to look for a Mog FX crate."
+    },
+    "sections": [
+      {
+        "id": "start-a-mog-off-by-challenging-another-player",
+        "heading": "Start a Mog Off by Challenging Another Player",
+        "intro": "ROLL TO LOOKSMAX describes a MOG OFF as a challenge against another player, followed by a Mog FX finisher. To try one with a friend, agree who will initiate, then look for an in-game challenge action associated with the other player. The listing does not identify a button, menu, range, or acceptance rule, so follow the controls and prompts that appear in your session.",
+        "paragraphs": [
+          "Have the recipient read the prompt before choosing how to respond. Compare both screens after that attempt. This makes it easier to tell whether a challenge appeared for the sender, reached the recipient, or showed a response option. If neither screen shows a clear change, compare what each player sees before trying again. A missing prompt alone does not establish that the recipient declined.",
+          "Use the two-player check below to keep the attempt easy to follow."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX Mog Off at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Start a Mog Off by Challenging Another Player",
+              "ROLL TO LOOKSMAX describes a MOG OFF as a challenge against another player, followed by a Mog FX finisher."
+            ],
+            [
+              "Check Which Mog FX Is Selected and Watch the Duel Finish",
+              "Mog FX are described as finishers for a MOG OFF."
+            ],
+            [
+              "Keep Looks Rolls Separate When Comparing Duel Results",
+              "Jawline, eyes, and height are traits you can roll for in ROLL TO LOOKSMAX."
+            ],
+            [
+              "Check the Listed Mog FX Crate Offer Before Counting on It",
+              "The Roblox description lists a Mog FX Crate offer for MOGGY!"
+            ]
+          ]
+        },
+        "bullets": [
+          "Sender: agree with your friend that you will initiate, find a challenge action associated with them, and note any confirmation or status shown on your screen.",
+          "Recipient: watch for an incoming challenge prompt, read its wording, and choose from the response options the game displays.",
+          "Together: compare the prompt and status on both screens before retrying, and follow any in-game instructions rather than assuming how the challenge works."
+        ]
+      },
+      {
+        "id": "check-which-mog-fx-is-selected-and-watch-the-duel-finish",
+        "heading": "Check Which Mog FX Is Selected and Watch the Duel Finish",
+        "intro": "Mog FX are described as finishers for a MOG OFF. To see what happens in your duel, keep three observations separate: which effect the game displays as selected, whether an effect appears at the finish, and what the result text says. Seeing one does not establish the others.",
+        "paragraphs": [
+          "Before the challenge, note the Mog FX name if the game shows a selected effect. After the duel, check for a finishing effect and read the result text on its own. This gives you a simple before-and-after comparison without assuming a specific menu, activation control, or playback trigger.",
+          "The game description does not explain how to select a Mog FX or what determines when its finishing animation plays. Record only what the two screens show, then compare observations with your opponent."
+        ],
+        "steps": [
+          {
+            "heading": "Sender",
+            "description": "agree with your friend that you will initiate, find a challenge action associated with them, and note any confirmation or status shown on your screen."
+          },
+          {
+            "heading": "Recipient",
+            "description": "watch for an incoming challenge prompt, read its wording, and choose from the response options the game displays."
+          },
+          {
+            "heading": "Together",
+            "description": "compare the prompt and status on both screens before retrying, and follow any in-game instructions rather than assuming how the challenge works."
+          }
+        ],
+        "bullets": [
+          "Before the duel, note any Mog FX the game identifies as selected.",
+          "At the finish, watch for a visible effect without assuming when it should trigger.",
+          "Read the result text separately from the animation and selected-effect display."
+        ]
+      },
+      {
+        "id": "keep-looks-rolls-separate-when-comparing-duel-results",
+        "heading": "Keep Looks Rolls Separate When Comparing Duel Results",
+        "intro": "Jawline, eyes, and height are traits you can roll for in ROLL TO LOOKSMAX. How those traits factor into Mog Off scoring is unclear, so compare what changed on your avatar separately from who won the duel.",
+        "paragraphs": [
+          "For example, if your jawline changes after a roll but your eyes and height look the same, note the jawline change before a rematch. A different result tells you only that the outcome changed after the roll. It does not mean the jawline decided the match."
+        ],
+        "bullets": [
+          "Record the result of a duel with the same friend before you roll.",
+          "If several traits change at once, set that rematch aside when comparing individual traits."
+        ]
+      },
+      {
+        "id": "check-the-listed-mog-fx-crate-offer-before-counting-on-it",
+        "heading": "Check the Listed Mog FX Crate Offer Before Counting on It",
+        "intro": "The Roblox description lists a Mog FX Crate offer for MOGGY! group members only. If you meet that requirement, open CODES from the left-hand menu and try redeeming the offer. The listing alone doesn't guarantee that the code still works, so check what the game says after you submit it.",
+        "paragraphs": [
+          "If the game confirms that you received the crate, treat that as a claim confirmation, not as a change to your selected finisher. Before your next Mog Off, look for the name of the effect the game shows as selected, if it displays one. Use that name, rather than the crate reward, to know which effect to watch for."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is the title above a player's avatar their Mog FX?",
+        "answer": "No. Titles are items players can unbox and display above their avatars, while Mog FX are finishers. An overhead title tells you what the player is displaying, not which finisher they have selected. Don't use that label to identify an effect you see at the end of a duel."
+      },
+      {
+        "question": "Can players outside the MOGGY! group claim the listed Mog FX Crate offer?",
+        "answer": "The listed crate offer is for group members only. The reward named for that offer is a Mog FX Crate, not a specific finisher. Membership meets the stated group condition, but it does not tell you whether the offer still redeems in the game."
+      },
+      {
+        "question": "Do I need to rebirth or brew a serum before trying a Mog Off?",
+        "answer": "The Roblox description presents serum brewing and rebirth alongside the True Adam and True Eve goals, separately from player challenges. It does not name either as a duel prerequisite. If the game shows a restriction when you try to challenge someone, read that message before changing your progression plans."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "moggy",
+      "lucky-wheel",
+      "rank",
+      "look"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "moggy",
+    "pageType": "guide",
+    "navLabel": "Moggy",
+    "title": "ROLL TO LOOKSMAX Moggy (2026): Group Join and Rewards",
+    "description": "Find the official MOGGY! Roblox group for ROLL TO LOOKSMAX, learn how to join and rejoin, and check group code eligibility, reward status, and common fixes.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "ROLL TO LOOKSMAX Moggy! Group: How to Join and Check Rewards",
+      "lead": "The ROLL TO LOOKSMAX moggy group is MOGGY!, the Roblox group named by the game’s creator for exclusive rewards. The game lists GROUPGANG as a members-only offer for a free Mog FX Crate, but a listed code is not a guarantee that it still works. Start from the game’s Roblox page, follow the MOGGY! creator name, and join on the account you play with. Then open CODES in the game’s left-hand menu to try the offer. The table and steps below separate finding the right group, checking your membership, and seeing whether the game accepts the code."
+    },
+    "sections": [
+      {
+        "id": "moggy-is-the-roblox-group-behind-the-game",
+        "heading": "MOGGY! Is the Roblox Group Behind the Game",
+        "intro": "On the official ROLL TO LOOKSMAX experience page, look for MOGGY! in the creator credit beneath the game title. The description also names MOGGY! as the group to join for exclusive rewards. The credit tells you who’s behind the experience; the description tells you why its Roblox group matters to players.",
+        "paragraphs": [
+          "If you found a group by typing “moggy” into Roblox search, don’t rely on the name alone, even if the spelling and exclamation point match. Go back to the experience page and open MOGGY! from the creator credit. That takes you to the group associated with the game rather than a search result that just looks right."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX Moggy at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "MOGGY! Is the Roblox Group Behind the Game",
+              "On the official ROLL TO LOOKSMAX experience page, look for MOGGY!"
+            ],
+            [
+              "Join on the Roblox Account You Play With",
+              "Before joining MOGGY!, check which Roblox username is signed in."
+            ],
+            [
+              "GROUPGANG Lists a Free Mog FX Crate for Members",
+              "The Roblox game listing advertises a free Mog FX Crate for redeeming GROUPGANG."
+            ],
+            [
+              "Mog FX Are Finishers for MOG OFF Duels",
+              "A Mog FX Crate matters because Mog FX are used as finishers in MOG OFF challenges."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "join-on-the-roblox-account-you-play-with",
+        "heading": "Join on the Roblox Account You Play With",
+        "intro": "Before joining MOGGY!, check which Roblox username is signed in. This matters if you open the group page in a browser but play ROLL TO LOOKSMAX in the Roblox app: compare the usernames in both places before you select Join.",
+        "paragraphs": [
+          "If you joined while ROLL TO LOOKSMAX was already open and the game doesn't recognize your membership, leave the experience, reopen it, and try again. You don't need to leave the Roblox group. Reopening the game is a troubleshooting step, not a requirement or a guaranteed fix."
+        ],
+        "bullets": [
+          "Open the ROLL TO LOOKSMAX experience listing and select MOGGY! from the creator line to reach the group page.",
+          "Select Roblox's Join option if it appears. If the page already shows that you're a member, you can skip this step.",
+          "Before returning to the game, check that the group page shows you as a member. If you discover you joined on a different account, switch to the username you play with and check the group page again. Join from that account if it isn't already a member."
+        ]
+      },
+      {
+        "id": "groupgang-lists-a-free-mog-fx-crate-for-members",
+        "heading": "GROUPGANG Lists a Free Mog FX Crate for Members",
+        "intro": "The Roblox game listing advertises a free Mog FX Crate for redeeming GROUPGANG. The offer is for MOGGY! group members only. Membership is the advertised requirement, but it doesn’t tell you whether the code will still be accepted.",
+        "paragraphs": [
+          "With ROLL TO LOOKSMAX open, select CODES from the menu on the left. Enter GROUPGANG as shown, without adding a space between GROUP and GANG, and submit it. Read the game’s response before closing the menu or entering the code again.",
+          "If the game rejects the code, write down the exact message. A message about membership gives you a reason to check the Roblox account you’re playing on. A rejection that doesn’t give a reason isn’t enough to tell whether the code expired or the game didn’t recognize your membership."
+        ]
+      },
+      {
+        "id": "mog-fx-are-finishers-for-mog-off-duels",
+        "heading": "Mog FX Are Finishers for MOG OFF Duels",
+        "intro": "A Mog FX Crate matters because Mog FX are used as finishers in MOG OFF challenges. ROLL TO LOOKSMAX describes MOG OFF as a way to challenge another player, then finish the encounter with a Mog FX. That makes the GROUPGANG reward relevant to players who want a cosmetic option for duel endings, even though the listed reward does not identify which effect the crate contains.",
+        "paragraphs": [
+          "The game description does not provide the crate’s contents or explain how to open and equip a Mog FX. Check the crate in your inventory after redeeming the group offer, then use the game’s available options to see whether an effect can be selected for a MOG OFF. The full challenge and finisher walkthrough belongs on the ROLL TO LOOKSMAX Mog Off guide."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I find the official MOGGY! group on Roblox?",
+        "answer": "Open https://www.roblox.com/games/84986900845010 and look for MOGGY! in the creator credit. Starting there ties the group name to the experience you intend to play. If you found a similarly named group through Roblox search, compare it with the creator entry on the experience page before joining."
+      },
+      {
+        "question": "Where do I check whether GROUPGANG is still redeemable?",
+        "answer": "Check in the game after joining the group. The Roblox description tells you what the offer was advertised to give, but it cannot tell you whether your submission will go through. Use the response in the CODES menu to decide whether to count on getting the crate."
+      },
+      {
+        "question": "Are liking and favoriting the game the same as joining the group?",
+        "answer": "No. The Roblox description asks players to like and favorite the experience for more codes, while its separate invitation to join MOGGY! is about group rewards. If you are trying to meet a members-only condition, check your membership on the group page rather than relying on your like or favorite."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "rank",
+      "mog-off",
+      "server-ip",
+      "lucky-wheel"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "rank",
+    "pageType": "guide",
+    "navLabel": "Rank",
+    "title": "ROLL TO LOOKSMAX Ranks (2026): Looks Tier Ladder Guide",
+    "description": "See how ROLL TO LOOKSMAX ranks relate to looks tiers, titles, serums, Mog Offs, and rebirth. Learn where to check your tier and how to plan your next step.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "ROLL TO LOOKSMAX Ranks: Looks Tiers and Progression",
+      "lead": "ROLL TO LOOKSMAX ranks track looks progression, but the Roblox game description does not list the tiers in order or give the requirements for reaching them. It also does not identify a menu for checking your current tier. When comparing rolls, note the trait that changed and record a rank only if the game explicitly labels it as such. If the game shows a next-tier requirement, use that wording to decide what to work on instead of guessing from a title or duel result. The table and steps below show what to record and how to keep looks rank separate from other goals."
+    },
+    "sections": [
+      {
+        "id": "trait-rolls-are-the-starting-point-for-looks-rank",
+        "heading": "Trait Rolls Are the Starting Point for Looks Rank",
+        "intro": "In ROLL TO LOOKSMAX, you roll for features such as jawline, eyes, and height as you work toward higher looks ranks. A roll result tells you about an individual feature, while a looks rank describes your overall progression. A change to your jawline, for example, shows that one feature changed. On its own, it does not show that you moved up a tier.",
+        "paragraphs": [
+          "In ROLL TO LOOKSMAX, you roll for features such as jawline, eyes, and height as you work toward higher looks ranks. A roll result tells you about an individual feature, while a looks rank describes your overall progression. A change to your jawline, for example, shows that one feature changed. On its own, it does not show that you moved up a tier."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX Ranks at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Trait Rolls Are the Starting Point for Looks Rank",
+              "In ROLL TO LOOKSMAX, you roll for features such as jawline, eyes, and height as you work toward higher looks ranks."
+            ],
+            [
+              "Use Explicit Rank Labels to Check Your Current and Next Tier",
+              "The Roblox listing mentions climbing the ranks but does not say where to check your tier, how the tiers are ordered, or what qualifies you for a…"
+            ],
+            [
+              "Overhead Titles and Mog FX Are Not Rank Checks",
+              "An overhead title is something a player can unbox and display above their avatar."
+            ],
+            [
+              "True Adam and True Eve Are Progression Goals, Not a Published Tier Order",
+              "The Roblox description names True Adam and True Eve alongside serum brewing and rebirth."
+            ]
+          ]
+        },
+        "bullets": [
+          "Start with one feature. If you want to compare eye results, note the eye trait you have before rolling, then check that same feature afterward.",
+          "If the roll shows a different feature, such as height, treat it as a separate result rather than comparing it with your previous eye trait.",
+          "Keep a new roll result separate from any change to your character. If the game shows both the rolled jawline and your current jawline, compare the current jawline before and after to see whether it actually changed."
+        ]
+      },
+      {
+        "id": "use-explicit-rank-labels-to-check-your-current-and-next-tier",
+        "heading": "Use Explicit Rank Labels to Check Your Current and Next Tier",
+        "intro": "The Roblox listing mentions climbing the ranks but does not say where to check your tier, how the tiers are ordered, or what qualifies you for a promotion.",
+        "paragraphs": [
+          "When you come across rank information in-game, keep three separate entries in your notes: the tier you hold, the tier you are working toward, and the condition for reaching it. For example, if the game names your current and next tiers but gives no requirement, you can record both names without assuming what will move you up."
+        ],
+        "bullets": [
+          "For your current rank, copy the name exactly as it appears where the game identifies it as the tier you hold. If you check again later, compare the same label before recording a promotion.",
+          "For your next tier, write down a name only if the game identifies it as the one that follows your current rank. A nearby name does not establish the order on its own.",
+          "For the requirement, copy the full condition the game ties to that next tier, including any target value it shows. Leave out any field the game does not display."
+        ]
+      },
+      {
+        "id": "overhead-titles-and-mog-fx-are-not-rank-checks",
+        "heading": "Overhead Titles and Mog FX Are Not Rank Checks",
+        "intro": "An overhead title is something a player can unbox and display above their avatar. Mog FX serves a different purpose: it’s a finisher used in a MOG OFF challenge. The title tells you what the player is showing off, while the finisher tells you what effect they used in the duel.",
+        "paragraphs": [
+          "An overhead title is something a player can unbox and display above their avatar. Mog FX serves a different purpose: it’s a finisher used in a MOG OFF challenge. The title tells you what the player is showing off, while the finisher tells you what effect they used in the duel."
+        ],
+        "bullets": [
+          "If a player unboxes a rare title and displays it above their head, you’re seeing a title they unlocked. The title’s rarity doesn’t tell you where that player stands on the looks ladder.",
+          "If that same player wins a MOG OFF and uses a Mog FX finisher, you’ve seen a duel result and the effect used to finish the match. Neither tells you whether the winner moved up a looks tier."
+        ]
+      },
+      {
+        "id": "true-adam-and-true-eve-are-progression-goals-not-a-published-tier-order",
+        "heading": "True Adam and True Eve Are Progression Goals, Not a Published Tier Order",
+        "intro": "The Roblox description names True Adam and True Eve alongside serum brewing and rebirth. That establishes them as progression goals, but it does not place either name on an ordered looks-rank ladder or explain what conditions unlock them.",
+        "paragraphs": [
+          "To tell a goal name from a rank requirement, check the wording shown in the game. Record True Adam or True Eve as a goal if the game presents it that way. Treat a serum, rebirth, or other milestone as a requirement only when the game explicitly says it is needed to reach that goal or a named tier. A title or goal name alone does not establish a rank promotion.",
+          "The description does not provide serum recipes, rebirth requirements, or reset details. For those mechanics, see the ROLL TO LOOKSMAX rebirth guide. Keep any rank entry tied to a tier label the game actually displays."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is my equipped title the same as my rank?",
+        "answer": "An equipped title is an unlock you can show above your avatar. If you swap titles and the words over your head change, that change alone does not show that you moved up or down a looks tier. Look for a separate label that explicitly identifies your rank."
+      },
+      {
+        "question": "How do True Adam and True Eve fit into progression?",
+        "answer": "The Roblox description presents them as goals to work toward and mentions serum brewing and rebirth alongside them. It does not give a specific looks tier at which either goal unlocks, so seeing one of those names is not enough to tell which requirements you have met."
+      },
+      {
+        "question": "Can a code give me a higher looks rank?",
+        "answer": "The rewards listed in the Roblox description include Aura, a Luck Potion, a Lucky Wheel spin, and crates, but none is described as a direct rank promotion. If you redeem an offer through the left-hand CODES menu, check what the game actually grants before counting it toward your next tier."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "server-ip",
+      "moggy",
+      "title-crate",
+      "mog-off"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "server-ip",
+    "pageType": "guide",
+    "navLabel": "Server IP",
+    "title": "ROLL TO LOOKSMAX Server IP & How To Join (2026) Guide",
+    "description": "Find out whether ROLL TO LOOKSMAX needs a server IP, how to join through Roblox or play with friends, and what to check if a lobby is full or won't load.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "ROLL TO LOOKSMAX Server IP & How To Join: How to Join & Server Info",
+      "lead": "ROLL TO LOOKSMAX server ip & how to join is straightforward because the game is accessed through its official Roblox experience listing rather than a separate address players type into a browser. Open the listing for ROLL TO LOOKSMAX by MOGGY!, confirm the experience name and creator, then use Roblox’s join flow. Friends can meet in the same experience when Roblox makes their session joinable. If a lobby is unavailable, return to the listing and try again. The sections below explain the entry point, friend joining, troubleshooting, lobby activity, and related in-game systems."
+    },
+    "sections": [
+      {
+        "id": "use-the-official-roblox-listing-instead-of-searching-for-a-separate-server-ip",
+        "heading": "Use the Official Roblox Listing Instead of Searching for a Separate Server IP",
+        "intro": "Search Roblox for ROLL TO LOOKSMAX and confirm that the experience is by MOGGY! before opening it. The supplied game description does not provide a separate server address, so use the Roblox experience listing as your entry point.",
+        "paragraphs": [
+          "Once the listing matches the game name and creator, select Roblox’s join option to enter. Check those details before launching if search results show similarly named experiences."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX Server IP & How To Join at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Use the Official Roblox Listing Instead of Searching for a Separate Server IP",
+              "Search Roblox for ROLL TO LOOKSMAX and confirm that the experience is by MOGGY!"
+            ],
+            [
+              "Join a Friend Through Roblox When Their Session Is Available",
+              "Ask your friend to enter ROLL TO LOOKSMAX first."
+            ],
+            [
+              "Retry the Roblox Entry Route When the Game Will Not Load",
+              "If Roblox gets stuck loading or drops you back out before you enter the lobby, close the failed attempt before trying again."
+            ],
+            [
+              "Read Lobby Activity Through the Game’s Progression Systems",
+              "Once you load into a lobby, pick an activity based on what you want to work on."
+            ],
+            [
+              "Check the Codes Menu After Joining and Follow the Related Guides",
+              "Once you’re in a ROLL TO LOOKSMAX lobby, select CODES from the menu on the left."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "join-a-friend-through-roblox-when-their-session-is-available",
+        "heading": "Join a Friend Through Roblox When Their Session Is Available",
+        "intro": "Ask your friend to enter ROLL TO LOOKSMAX first. Then open their Roblox profile and check that their current experience is ROLL TO LOOKSMAX. If Roblox offers a Join option, use it to enter their session. Launching the game separately gets you into the same experience, but it doesn’t guarantee you’ll land in the same lobby.",
+        "paragraphs": [
+          "If Join isn’t available, ask your friend to confirm they’re still in the game and check whether their Roblox settings allow you to join. If you both load in but can’t see each other, compare the player lists before trying to start a challenge.",
+          "Once you’re in the same lobby, challenge your friend to a MOG OFF. A Mog FX is a finisher you can use during the challenge."
+        ]
+      },
+      {
+        "id": "retry-the-roblox-entry-route-when-the-game-will-not-load",
+        "heading": "Retry the Roblox Entry Route When the Game Will Not Load",
+        "intro": "If Roblox gets stuck loading or drops you back out before you enter the lobby, close the failed attempt before trying again. Start the next launch from the experience page so you can check exactly which game Roblox is opening.",
+        "paragraphs": [
+          "If the retry fails too, note whether Roblox never opens or opens but stops before you reach the lobby. Save any error message Roblox shows so you have the exact wording if you need help."
+        ],
+        "bullets": [
+          "Reopen the official Roblox listing and check that it says ROLL TO LOOKSMAX and credits MOGGY! as the creator.",
+          "If either detail differs, go back and find the matching listing before launching.",
+          "Start a fresh join attempt from that listing."
+        ]
+      },
+      {
+        "id": "read-lobby-activity-through-the-game-s-progression-systems",
+        "heading": "Read Lobby Activity Through the Game’s Progression Systems",
+        "intro": "Once you load into a lobby, pick an activity based on what you want to work on. Roll for a specific trait, such as a jawline, eyes, or height, if you’re looking to change your appearance. If you’d rather brew a serum, check the in-game recipe before deciding what to make.",
+        "paragraphs": [
+          "True Adam and True Eve are longer-term goals to keep in mind when you’re ready to look beyond individual trait rolls. Treat rebirth as a separate decision from what you do when you first join. Before committing, check whether you meet the rebirth requirements and what happens to your current progress. If the game doesn’t make clear what carries over, don’t assume your current traits will stay."
+        ]
+      },
+      {
+        "id": "check-the-codes-menu-after-joining-and-follow-the-related-guides",
+        "heading": "Check the Codes Menu After Joining and Follow the Related Guides",
+        "intro": "Once you’re in a ROLL TO LOOKSMAX lobby, select CODES from the menu on the left. The Roblox listing can show what an offer was advertised to give you, but a listed reward doesn’t mean the code still works. Try the code in the in-game menu before counting on the reward.",
+        "paragraphs": [
+          "The listed Mog FX Crate offer is for MOGGY! group members only. If you joined the lobby with a friend, check your own group membership before trying that offer. Being in the same lobby doesn’t make both players eligible.",
+          "For code status, listed rewards, and redemption steps, see the ROLL TO LOOKSMAX codes guide. If you joined to challenge a friend, the MOG OFF guide covers duels and Mog FX finishers."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I need a server IP to play ROLL TO LOOKSMAX?",
+        "answer": "No separate server address is identified for the game. Start from the official Roblox experience listing for ROLL TO LOOKSMAX, check that MOGGY! is shown as the creator, and use Roblox’s normal experience entry flow. The listing is also the safest place to confirm that you opened the intended game."
+      },
+      {
+        "question": "How do I join the same lobby as a friend?",
+        "answer": "Open the ROLL TO LOOKSMAX experience through Roblox and use the available join option for your friend’s session. If the session cannot be joined, return to the official listing and launch the experience directly. Once together, you can use the game’s player-versus-player MOG OFF feature."
+      },
+      {
+        "question": "Why is the Join button unavailable on my friend's profile?",
+        "answer": "The supplied game information does not define Roblox’s profile privacy rules or give a game-specific reason for an unavailable Join button. Check that your friend is in ROLL TO LOOKSMAX, reopen the official experience listing, and try entering from the game page instead of relying only on the profile shortcut."
+      },
+      {
+        "question": "What can I do if the Roblox server is full?",
+        "answer": "Return to the ROLL TO LOOKSMAX listing and try the join flow again after the failed attempt. The available game information does not publish a server capacity or a queue procedure, so the official experience page remains the practical place to restart the connection and select an available session."
+      },
+      {
+        "question": "Where can I check whether the player count is current?",
+        "answer": "Use the live Roblox experience page when you are ready to join. A dated player-count snapshot should not be treated as a guaranteed current lobby total, and the supplied listing does not provide a permanent server-capacity figure. The page’s current join state is more relevant for an immediate play attempt."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "title-crate",
+      "rank",
+      "aura",
+      "moggy"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "title-crate",
+    "pageType": "guide",
+    "navLabel": "Title Crate",
+    "title": "ROLL TO LOOKSMAX Title Crates (2026): Claim and Equip",
+    "description": "Learn how to claim and open Title Crates in ROLL TO LOOKSMAX, where equipped titles appear, and how titles differ from looks ranks, Mog FX, and other rewards.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "ROLL TO LOOKSMAX Title Crates: How to Claim, Open, and Display Titles",
+      "lead": "The Roblox listing advertises RELEASE as a way to get ROLL TO LOOKSMAX title crates, but the offer has a deadline, so check whether the game still accepts it. Unboxed titles can appear above your avatar's head, but the listing does not name the controls for opening a crate or switching titles. To check the offer, open CODES on the left and read the response after submitting RELEASE. If you receive a crate, follow any opening prompt the game shows and note the title name if one appears. The table and steps below separate claiming the crate, opening it, and checking what other players can see."
+    },
+    "sections": [
+      {
+        "id": "check-the-release-offer-in-the-left-hand-codes-menu",
+        "heading": "Check the RELEASE Offer in the Left-Hand CODES Menu",
+        "intro": "The Roblox listing advertises 2,500 Aura and one Title Crate for RELEASE. It gives November 27 as the deadline but does not specify a year.",
+        "paragraphs": [
+          "To see whether you can still claim the bundle, enter RELEASE in the CODES menu on the left. If the game reports that the code expired or was already redeemed, don't count on getting a new crate from that attempt. If the response is unclear, check for the crate itself before moving on. An increase in Aura alone doesn't confirm that you received both parts of the bundle."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX Title Crates at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Check the RELEASE Offer in the Left-Hand CODES Menu",
+              "The Roblox listing advertises 2,500 Aura and one Title Crate for RELEASE."
+            ],
+            [
+              "Opening a Title Crate Unlocks a Title",
+              "A reward message that says Title Crate tells you what you received, not which title you unlocked."
+            ],
+            [
+              "Look Above Your Avatar to Check Which Title Is Showing",
+              "To see which title other players can see in ROLL TO LOOKSMAX, ask someone nearby to read the exact text above your avatar."
+            ],
+            [
+              "Check Looks Progress Separately From Your Overhead Title",
+              "A new jawline is a trait result, not a title or proof that you moved up a looks rank."
+            ]
+          ]
+        },
+        "bullets": [
+          "If the game rejects the code without giving a reason, double-check that you entered RELEASE exactly as listed before assuming the offer has ended."
+        ]
+      },
+      {
+        "id": "opening-a-title-crate-unlocks-a-title",
+        "heading": "Opening a Title Crate Unlocks a Title",
+        "intro": "A reward message that says Title Crate tells you what you received, not which title you unlocked. The crate is the item you open; the title is the reward inside. The Roblox listing does not say where to open the crate.",
+        "paragraphs": [
+          "A reward message that says Title Crate tells you what you received, not which title you unlocked. The crate is the item you open; the title is the reward inside. The Roblox listing does not say where to open the crate."
+        ],
+        "bullets": [
+          "If the game shows an opening prompt, check that it names the Title Crate before you confirm. A Mog FX Crate is a different reward.",
+          "After opening the crate, read the result before closing it. If it shows a title name, write it down exactly as it appears.",
+          "If the message only confirms that you received a crate, do not count it as an unboxing result."
+        ]
+      },
+      {
+        "id": "look-above-your-avatar-to-check-which-title-is-showing",
+        "heading": "Look Above Your Avatar to Check Which Title Is Showing",
+        "intro": "To see which title other players can see in ROLL TO LOOKSMAX, ask someone nearby to read the exact text above your avatar. Compare what they read with the name of the title you just unlocked. That tells you whether the new title is on display without assuming that unlocking it equips it.",
+        "paragraphs": [
+          "If the game shows a clearly labeled control for choosing a title, select the one you want and ask the same player to check again. Use the overhead text to confirm the change rather than relying on the selection alone."
+        ],
+        "bullets": [
+          "If the text matches the title name you noted, the new title is on display.",
+          "If the player reads a different title, that is the one they currently see.",
+          "If the player sees no title, that check does not tell you whether the unlock succeeded."
+        ]
+      },
+      {
+        "id": "check-looks-progress-separately-from-your-overhead-title",
+        "heading": "Check Looks Progress Separately From Your Overhead Title",
+        "intro": "A new jawline is a trait result, not a title or proof that you moved up a looks rank. If you roll a jawline and unbox a title in the same session, compare each result with what you had before rather than treating both changes as a promotion.",
+        "paragraphs": [
+          "A new jawline is a trait result, not a title or proof that you moved up a looks rank. If you roll a jawline and unbox a title in the same session, compare each result with what you had before rather than treating both changes as a promotion."
+        ],
+        "bullets": [
+          "Write down the text above your avatar before opening a Title Crate so you have a baseline for any change in the displayed title.",
+          "If the game explicitly shows your looks rank, compare that same rank label before and after the trait roll. Don't use the overhead text as a substitute.",
+          "If the jawline changes but the rank label stays the same, record the new trait without counting it as a rank increase."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I get a Title Crate in ROLL TO LOOKSMAX?",
+        "answer": "The listed crate offer is RELEASE, which bundles one Title Crate with 2,500 Aura. Use CODES on the left to see whether the game still honors the offer. The November 27 deadline in the Roblox description does not include a year, so the date alone does not tell you whether you can claim it today."
+      },
+      {
+        "question": "Where do other players see my title?",
+        "answer": "A displayed title appears above your avatar's head. After unboxing, note the name of the title you received and ask someone in the same server to read the label they see above you. That tells you whether the new title is showing without assuming the game equipped it when you opened the crate."
+      },
+      {
+        "question": "Does a title change my looks rank?",
+        "answer": "The Roblox description presents titles as something to display and looks ranks as progression. It does not say that unboxing or showing a title raises your rank. If the game shows a separate rank label, use that label to check for a promotion instead of judging by the text above your avatar."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "aura",
+      "server-ip",
+      "rebirths",
+      "rank"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "updates",
+    "pageType": "updates",
+    "navLabel": "Updates",
+    "title": "ROLL TO LOOKSMAX Update (2026): Patch Notes and History",
+    "description": "Track ROLL TO LOOKSMAX patch notes, content and balance changes, code updates, and release timing. See what Roblox confirms and what to recheck after a patch.",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Updates",
+      "heading": "ROLL TO LOOKSMAX Update Tracker: Patch Notes and What Changed",
+      "lead": "The official Roblox listing does not give a dated ROLL TO LOOKSMAX update, a patch changelog, or a date for the next release. It describes game features and promotional offers without saying when those features were added or changed. Start with the Roblox experience credited to MOGGY! when checking a patch claim. Look for a dated note that names the change, and treat any in-game observation as a description of what you see now, not when it shipped. The table and steps below separate release information, code notices, and checks you can make in-game."
+    },
+    "sections": [
+      {
+        "id": "the-official-roblox-listing-does-not-give-a-patch-date",
+        "heading": "The Official Roblox Listing Does Not Give a Patch Date",
+        "intro": "Open the official ROLL TO LOOKSMAX experience at https://www.roblox.com/games/84986900845010. The description is an overview, not a record of what was available at launch. A feature's place in that description doesn't tell you which update added it.",
+        "paragraphs": [
+          "If a dated announcement appears, match its game title and creator to the ROLL TO LOOKSMAX listing by MOGGY! Then read what it says changed: a new feature adds something players couldn't access before, a balance change adjusts an existing mechanic, and a fix addresses something that wasn't working as intended."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX Update at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "The Official Roblox Listing Does Not Give a Patch Date",
+              "Open the official ROLL TO LOOKSMAX experience at https://www.roblox.com/games/84986900845010."
+            ],
+            [
+              "Trait Rolls and MOG OFFs Are Listed Features, Not Patch Additions",
+              "In ROLL TO LOOKSMAX, you roll for looks such as jawlines, eyes, and height, and challenge other players to MOG OFFs with Mog FX finishers."
+            ],
+            [
+              "Code Deadlines Are Not Patch Dates",
+              "The ROLL TO LOOKSMAX Roblox description lists November 27 as the deadline for the RELEASE code."
+            ],
+            [
+              "Check Rebirth Requirements Before Confirming a Reset",
+              "The Roblox description mentions serum brewing, rebirth, and the True Adam and True Eve goals, but leaves recipes, rebirth eligibility, and reset…"
+            ]
+          ]
+        },
+        "bullets": [
+          "Release timing: The listing does not give a patch date. In an announcement, look for when the update went live, which may differ from the date the note was posted.",
+          "Specific changes: The listing names features without marking them as new or revised. A patch note should name the feature or behavior that changed.",
+          "Next release: The listing gives no schedule. If an announcement names a future date, check whether it is a target or a confirmed release date."
+        ]
+      },
+      {
+        "id": "trait-rolls-and-mog-offs-are-listed-features-not-patch-additions",
+        "heading": "Trait Rolls and MOG OFFs Are Listed Features, Not Patch Additions",
+        "intro": "In ROLL TO LOOKSMAX, you roll for looks such as jawlines, eyes, and height, and challenge other players to MOG OFFs with Mog FX finishers.",
+        "paragraphs": [
+          "If someone says a trait was added or removed, compare the options you see in-game with an older screenshot or note that shows the same trait category. Record the exact name and whether it is listed in each. If the older screenshot shows only a roll result, it cannot tell you what else was available at the time. Getting an unfamiliar jawline on one roll does not mean it is new or that its odds changed.",
+          "For a claimed MOG OFF change, note where the difference appeared: when you issued the challenge or when the Mog FX finisher played. For example, a different finisher animation is a visual difference, not proof that duels are scored differently. If all you have is one unexpected win or loss, that result alone cannot establish a scoring change."
+        ]
+      },
+      {
+        "id": "code-deadlines-are-not-patch-dates",
+        "heading": "Code Deadlines Are Not Patch Dates",
+        "intro": "The ROLL TO LOOKSMAX Roblox description lists November 27 as the deadline for the RELEASE code. Despite the name, RELEASE is a promo code, and the date beside it says when the offer was advertised to end, not when the game launched or a patch went live.",
+        "paragraphs": [
+          "The ROLL TO LOOKSMAX Roblox description lists November 27 as the deadline for the RELEASE code. Despite the name, RELEASE is a promo code, and the date beside it says when the offer was advertised to end, not when the game launched or a patch went live."
+        ],
+        "bullets": [
+          "Check the Roblox description to see what the offer advertises, including any deadline or eligibility condition listed beside the code.",
+          "To see whether the game accepts the code for you, open CODES in the left-hand menu, submit the code, and read the response. A rejection does not tell you when the code stopped working or whether an update had anything to do with it.",
+          "Use a dated patch note to check what changed. A code appearing in the description or working in the menu does not, by itself, establish that a patch shipped."
+        ]
+      },
+      {
+        "id": "check-rebirth-requirements-before-confirming-a-reset",
+        "heading": "Check Rebirth Requirements Before Confirming a Reset",
+        "intro": "The Roblox description mentions serum brewing, rebirth, and the True Adam and True Eve goals, but leaves recipes, rebirth eligibility, and reset details unexplained. Before committing to a rebirth after time away, read any requirements and reset warnings displayed in-game.",
+        "paragraphs": [
+          "The Roblox description mentions serum brewing, rebirth, and the True Adam and True Eve goals, but leaves recipes, rebirth eligibility, and reset details unexplained. Before committing to a rebirth after time away, read any requirements and reset warnings displayed in-game."
+        ],
+        "bullets": [
+          "Check the current prompt for eligibility conditions. If it lists a requirement you remember differently, save the exact wording before taking further action.",
+          "Read any warning about what resets and what carries over. If the consequences remain unclear, hold off on confirming until you understand what you would lose.",
+          "If you saved an earlier screenshot or note, compare it with the current prompt and record the precise difference, including any changed requirement or warning.",
+          "Keep that wording comparison separate from a patch claim. A changed prompt alone cannot establish when the difference appeared or whether it reflects an intended adjustment or a bug."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where should I look for official patch notes?",
+        "answer": "Start with the Roblox experience page credited to MOGGY! and check that the address contains game number 84986900845010. The experience description is a starting point, not a patch log. If you see a post about a change elsewhere, look for a dated note from MOGGY! that identifies the same experience."
+      },
+      {
+        "question": "Does a new code mean the game received a content update?",
+        "answer": "Not on its own. The Roblox description advertises both game features and code rewards. Even if the in-game CODES menu accepts an offer, that result only tells you about the redemption you tried. It does not show that a mode, item, or balance change shipped alongside it."
+      },
+      {
+        "question": "What should I check if a title or Mog FX stops appearing?",
+        "answer": "Check the two effects separately: titles are displayed above the avatar, while Mog FX are described as MOG OFF finishers. If something is missing, note whether it was the overhead text or the effect at the end of the duel. Include what you expected to see and when it last appeared normally."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "aura",
+      "title-crate",
+      "codes",
+      "server-ip"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "aura",
+    "pageType": "guide",
+    "navLabel": "Aura",
+    "title": "ROLL TO LOOKSMAX How To Get Aura (2026): Earn & Redeem",
+    "description": "Learn how to get Aura in ROLL TO LOOKSMAX from verified sources, tell Aura codes from item rewards, and check your balance after redeeming or spending Aura.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "ROLL TO LOOKSMAX How To Get Aura Guide: How It Works & Best Tips",
+      "lead": "The ROLL TO LOOKSMAX how to get Aura answer currently has two Aura amounts advertised in the supplied Roblox description: 2,500 from RELEASE and 5,000 from 10KVISITS. The listing does not confirm that either code still works, and it gives no verified non-code earning method. To check an advertised code, open the game and select CODES from the left-hand menu. Compare the reward shown there with your balance before and after redeeming. The sections below distinguish direct Aura rewards from item rewards and point to the codes page for code status and redemption details."
+    },
+    "sections": [
+      {
+        "id": "which-listed-codes-advertise-aura-rewards",
+        "heading": "Which Listed Codes Advertise Aura Rewards",
+        "intro": "The Roblox description gives RELEASE a November 27 deadline but does not give a year. It does not list a deadline for 10KVISITS. Neither the advertised reward nor the absence of a deadline tells you whether a code still works today.",
+        "paragraphs": [
+          "See the ROLL TO LOOKSMAX codes guide for the full code list, redemption status, and instructions."
+        ],
+        "table": {
+          "caption": "ROLL TO LOOKSMAX How To Get Aura at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Which Listed Codes Advertise Aura Rewards",
+              "The Roblox description gives RELEASE a November 27 deadline but does not give a year."
+            ],
+            [
+              "How to Distinguish Aura From Item and Spin Rewards",
+              "If you're redeeming a code specifically for Aura, look for an amount labeled Aura in the reward description."
+            ],
+            [
+              "Redeem an Advertised Code and Compare Your Aura Balance",
+              "Open CODES from the left-hand menu in ROLL TO LOOKSMAX and submit just one Aura code at a time."
+            ],
+            [
+              "What the Available Information Establishes About Other Aura Methods",
+              "The Roblox description for ROLL TO LOOKSMAX does not identify a way to earn Aura outside of codes or explain where to spend it."
+            ]
+          ]
+        },
+        "bullets": [
+          "RELEASE advertises 2,500 Aura plus a Title Crate.",
+          "10KVISITS advertises 5,000 Aura, the larger of the two listed Aura rewards."
+        ]
+      },
+      {
+        "id": "how-to-distinguish-aura-from-item-and-spin-rewards",
+        "heading": "How to Distinguish Aura From Item and Spin Rewards",
+        "intro": "If you're redeeming a code specifically for Aura, look for an amount labeled Aura in the reward description. RELEASE is a mixed reward: the listed Aura amount is the direct reward, and the Title Crate comes alongside it. Don't count the crate as extra Aura when working out how much the code advertises.",
+        "paragraphs": [
+          "The other offers below name an item or a spin without listing a direct Aura amount. In particular, a free Lucky Wheel spin is the advertised reward, not a promise of what the wheel will land on."
+        ],
+        "bullets": [
+          "LOOKSMAXXED lists a free Luck Potion rather than a direct Aura reward.",
+          "MOGGED lists one free Lucky Wheel spin, with no outcome named.",
+          "GROUPGANG lists a free Mog FX Crate and is restricted to group members."
+        ]
+      },
+      {
+        "id": "redeem-an-advertised-code-and-compare-your-aura-balance",
+        "heading": "Redeem an Advertised Code and Compare Your Aura Balance",
+        "intro": "Open CODES from the left-hand menu in ROLL TO LOOKSMAX and submit just one Aura code at a time. The Roblox listing points you to CODES but does not say where the Aura balance appears or what a successful redemption looks like.",
+        "paragraphs": [
+          "Open CODES from the left-hand menu in ROLL TO LOOKSMAX and submit just one Aura code at a time. The Roblox listing points you to CODES but does not say where the Aura balance appears or what a successful redemption looks like."
+        ],
+        "bullets": [
+          "If you can see an Aura total, note it before submitting the code. Use the same display afterward so you compare the same counter.",
+          "Read any message the game shows after you submit the code. If it reports an error, check the spelling before trying again.",
+          "Before trying another code or doing anything else that could change the balance, subtract your starting total from the new total and compare the difference with the advertised Aura amount. If the total is unchanged or you cannot see it, the balance check alone does not confirm that you received Aura."
+        ]
+      },
+      {
+        "id": "what-the-available-information-establishes-about-other-aura-methods",
+        "heading": "What the Available Information Establishes About Other Aura Methods",
+        "intro": "The Roblox description for ROLL TO LOOKSMAX does not identify a way to earn Aura outside of codes or explain where to spend it.",
+        "paragraphs": [
+          "The description pairs MOG OFF challenges with Mog FX finishers and says unboxed titles appear above your character’s head. It also mentions serum brewing, rebirth, and the True Adam and True Eve goals without naming Aura as a reward or requirement. If you’re choosing what to do next specifically to earn Aura, look for a reward that names Aura outright before committing to an activity.",
+          "If your goal is to change your character’s appearance, see the ROLL TO LOOKSMAX looks guide for details on rolling traits such as jawlines, eyes, and height."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which listed codes advertise Aura directly?",
+        "answer": "The supplied Roblox description lists RELEASE for 2,500 Aura and a Title Crate, and 10KVISITS for 5,000 Aura. These are advertised rewards, not confirmation that either code is currently redeemable. Check the codes page for the available status and redemption details."
+      },
+      {
+        "question": "Where do I enter a code?",
+        "answer": "Open ROLL TO LOOKSMAX and choose CODES from the menu on the left. The listing identifies that menu as the code entry point. For the code list and redemption guidance, use the ROLL TO LOOKSMAX codes page."
+      },
+      {
+        "question": "Does a crate or Lucky Wheel spin count as Aura?",
+        "answer": "No. The listing names Title Crates, a Mog FX Crate, a Luck Potion, and a Lucky Wheel spin as separate rewards. Only RELEASE and 10KVISITS are described with an Aura amount in the supplied listing."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "rebirths",
+      "title-crate",
+      "beginner-guide",
+      "server-ip"
+    ],
+    "lastReviewed": "2026-11-27"
+  }
+]

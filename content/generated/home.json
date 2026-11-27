@@ -1,0 +1,239 @@
+{
+  "enabled": true,
+  "slug": "",
+  "pageType": "home",
+  "title": "ROLL TO LOOKSMAX (2026): Roblox Wiki and Starter Guide",
+  "description": "Find the official Roblox listing for ROLL TO LOOKSMAX, learn what to do in your first session, and browse codes, recent updates, and guides for your next goal.",
+  "navVisible": true,
+  "hero": {
+    "eyebrow": "ROLL TO LOOKSMAX Wiki & Guide",
+    "heading": "ROLL TO LOOKSMAX Wiki and Roblox Starter Guide",
+    "lead": "Start with the official ROLL TO LOOKSMAX listing on Roblox, published by MOGGY!. If you found the game through search, compare the creator name and the game number in the address before joining. In your first session, try rolling for a trait such as eyes, height, or a jawline. From there, pick something you want to try next: challenging another player, collecting a title, or looking into rebirth. The steps and quick-reference table below help you identify the right listing, choose a first goal, and find the in-game code menu.",
+    "supportingText": "",
+    "primaryLink": {
+      "label": "Open Codes",
+      "slug": "codes"
+    },
+    "secondaryLink": {
+      "label": "Open official game page",
+      "url": "https://www.roblox.com/games/84986900845010"
+    }
+  },
+  "sections": [
+    {
+      "id": "official-roblox-listing-check-the-creator-and-game-number",
+      "heading": "Official Roblox Listing: Check the Creator and Game Number",
+      "intro": "Open the official ROLL TO LOOKSMAX listing at https://www.roblox.com/games/84986900845010. Before joining from a search result, compare its experience name, creator, and game number with the details below.",
+      "paragraphs": [
+        "The listing details are ROLL TO LOOKSMAX, published by MOGGY!, with game number 84986900845010. Matching all three gives you a practical way to confirm you have reached the intended Roblox experience.",
+        "If a search result shows different details, return to the direct listing above and check the creator name and number in the address before you join. Roblox search results can be opened in separate tabs, so compare the details on the listing page itself rather than relying on a similar-looking result title."
+      ],
+      "table": {
+        "caption": "ROLL TO LOOKSMAX at a Glance",
+        "columns": [
+          "Topic",
+          "What you'll find"
+        ],
+        "rows": [
+          [
+            "Official Roblox Listing: Check the Creator and Game Number",
+            "Open the official ROLL TO LOOKSMAX listing at https://www.roblox.com/games/84986900845010."
+          ],
+          [
+            "Your First Session: Roll for Traits and Pick a Goal",
+            "ROLL TO LOOKSMAX starts with appearance rolls."
+          ],
+          [
+            "Longer-Term Goals: Serums, Rebirth, True Adam and True Eve",
+            "Returning players can treat serum brewing, rebirth, True Adam, and True Eve as separate long-term goals."
+          ],
+          [
+            "Where to Enter Codes and Check Reward Conditions",
+            "To redeem a code in ROLL TO LOOKSMAX, open CODES in the left-hand menu once you’re in the game."
+          ]
+        ]
+      },
+      "bullets": [
+        "Experience name: ROLL TO LOOKSMAX.",
+        "Creator: MOGGY!.",
+        "Game number: 84986900845010."
+      ]
+    },
+    {
+      "id": "your-first-session-roll-for-traits-and-pick-a-goal",
+      "heading": "Your First Session: Roll for Traits and Pick a Goal",
+      "intro": "ROLL TO LOOKSMAX starts with appearance rolls. You can roll for traits such as jawlines, eyes, and height, then work toward better looks as you decide how you want to spend your early sessions. The game also gives you several directions to explore, so you can focus on changing your appearance, testing yourself against another player, or collecting items that show your progress.",
+      "paragraphs": [
+        "A MOG OFF is the player-versus-player goal described in the game listing. Mog FX are finishers used after or during that challenge, so you do not need to treat them as a separate milestone before trying a duel. Titles offer another path. You can unbox rare titles and display an unlocked title above your character’s head, giving you a visible collection goal alongside appearance rolls."
+      ],
+      "bullets": [
+        "Roll once or more for an appearance trait such as a jawline, eyes, or height.",
+        "Choose whether your next goal is improving a trait, challenging another player to a MOG OFF, or pursuing a title.",
+        "Treat Mog FX as duel finishers rather than a required preparation step.",
+        "Collect and display titles when you want a visible status goal above your character.",
+        "Use the dedicated MOG OFF guide for challenge details and the title crate guide for instructions about obtaining and displaying titles."
+      ]
+    },
+    {
+      "id": "longer-term-goals-serums-rebirth-true-adam-and-true-eve",
+      "heading": "Longer-Term Goals: Serums, Rebirth, True Adam and True Eve",
+      "intro": "Returning players can treat serum brewing, rebirth, True Adam, and True Eve as separate long-term goals. The Roblox description names all four systems, but it does not publish serum recipes, rebirth requirements, or the exact progress needed for either named transformation.",
+      "paragraphs": [
+        "Serums belong to the preparation side of progression. Check the brewing interface for the ingredients and outcome shown before spending materials, then decide whether the result supports the trait or rank you are currently pursuing. The available description does not provide a confirmed recipe, so use the in-game requirements displayed for the serum you want.",
+        "Rebirth is a major decision point for players who have already built progress. Before selecting it, open the rebirth screen and review every listed requirement. Read the confirmation text carefully, especially any section describing progress, currency, traits, titles, or other items affected by the reset. The current listing does not state what rebirth resets, so the confirmation screen should determine whether you are ready.",
+        "True Adam and True Eve are named end goals in the game description. They do not need to be treated as a mandatory order with serum brewing or rebirth. For a step-by-step preparation checklist, use the ROLL TO LOOKSMAX rebirth guide when you are ready to compare your current progress with the rebirth requirements."
+      ],
+      "bullets": [
+        "Check the serum interface before gathering materials so you know the displayed recipe and result.",
+        "Review the rebirth requirements and confirmation screen before committing.",
+        "Treat True Adam and True Eve as named goals while choosing the progression route that fits your current account.",
+        "Return to the rebirth guide for the detailed reset-preparation checklist."
+      ]
+    },
+    {
+      "id": "where-to-enter-codes-and-check-reward-conditions",
+      "heading": "Where to Enter Codes and Check Reward Conditions",
+      "intro": "To redeem a code in ROLL TO LOOKSMAX, open CODES in the left-hand menu once you’re in the game. The Roblox description tells you what reward was advertised and may include conditions for claiming it. Seeing an offer there doesn’t guarantee the game still accepts the code.",
+      "paragraphs": [
+        "To redeem a code in ROLL TO LOOKSMAX, open CODES in the left-hand menu once you’re in the game. The Roblox description tells you what reward was advertised and may include conditions for claiming it. Seeing an offer there doesn’t guarantee the game still accepts the code."
+      ],
+      "bullets": [
+        "Look in the official Roblox experience description for code announcements. Read the full entry for the reward you’re after, including any deadline or membership note next to it.",
+        "Check whether the offer is limited to group members. The Mog FX Crate offer, for example, was advertised for group members only. Don’t assume that the same requirement applies to every reward.",
+        "Enter the code as written in the in-game CODES menu. If the game doesn’t accept it, check what you typed against the listing and reread the offer for an expiry date or a membership condition before trying again."
+      ]
+    },
+    {
+      "id": "guide-directory-codes",
+      "eyebrow": "Guides & Wiki",
+      "heading": "ROLL TO LOOKSMAX Codes & Rewards",
+      "intro": "Dedicated ROLL TO LOOKSMAX Codes & Rewards pages for ROLL TO LOOKSMAX players.",
+      "links": [
+        {
+          "label": "ROLL TO LOOKSMAX Codes",
+          "slug": "codes",
+          "description": "Check ROLL TO LOOKSMAX code status and rewards, see any group requirements, and follow the in-game redemption steps. Learn what to do if a code fails."
+        }
+      ]
+    },
+    {
+      "id": "guide-directory-updates",
+      "eyebrow": "Guides & Wiki",
+      "heading": "ROLL TO LOOKSMAX Updates & News",
+      "intro": "Dedicated ROLL TO LOOKSMAX Updates & News pages for ROLL TO LOOKSMAX players.",
+      "links": [
+        {
+          "label": "ROLL TO LOOKSMAX Update",
+          "slug": "updates",
+          "description": "Track ROLL TO LOOKSMAX patch notes, content and balance changes, code updates, and release timing. See what Roblox confirms and what to recheck after a patch."
+        }
+      ]
+    },
+    {
+      "id": "guide-directory-guides",
+      "eyebrow": "Guides & Wiki",
+      "heading": "ROLL TO LOOKSMAX Guides",
+      "intro": "Every ROLL TO LOOKSMAX Guides page, plus the full index for this topic.",
+      "links": [
+        {
+          "label": "ROLL TO LOOKSMAX Rebirth",
+          "slug": "rebirths",
+          "description": "Learn how rebirth fits into ROLL TO LOOKSMAX, compare looks tiers with rebirth milestones, and check what to confirm before aiming for True Adam or True Eve."
+        },
+        {
+          "label": "ROLL TO LOOKSMAX Beginner Guide",
+          "slug": "beginner-guide",
+          "description": "Learn to play ROLL TO LOOKSMAX with a first-hour checklist for controls, codes, group perks, Aura rolls, and your first Mog Off, plus a plan for hour two."
+        },
+        {
+          "label": "ROLL TO LOOKSMAX Looks",
+          "slug": "look",
+          "description": "Learn how to roll looks in ROLL TO LOOKSMAX, which traits to track, how to budget Aura, and when to use Luck Potions for Mog Off or rebirth goals in Roblox."
+        },
+        {
+          "label": "ROLL TO LOOKSMAX Lucky Wheel",
+          "slug": "lucky-wheel",
+          "description": "Learn how the ROLL TO LOOKSMAX Lucky Wheel works, where to check for free spins, how to redeem a spin code, and what to try if a spin does not appear."
+        },
+        {
+          "label": "ROLL TO LOOKSMAX Mog Off",
+          "slug": "mog-off",
+          "description": "Learn how to start a Mog Off in ROLL TO LOOKSMAX, decide when to accept or decline, and see where Mog FX finishers, looks rolls, and codes fit into duels."
+        },
+        {
+          "label": "ROLL TO LOOKSMAX Moggy",
+          "slug": "moggy",
+          "description": "Find the official MOGGY! Roblox group for ROLL TO LOOKSMAX, learn how to join and rejoin, and check group code eligibility, reward status, and common fixes."
+        },
+        {
+          "label": "ROLL TO LOOKSMAX Ranks",
+          "slug": "rank",
+          "description": "See how ROLL TO LOOKSMAX ranks relate to looks tiers, titles, serums, Mog Offs, and rebirth. Learn where to check your tier and how to plan your next step."
+        },
+        {
+          "label": "ROLL TO LOOKSMAX Server IP & How To Join",
+          "slug": "server-ip",
+          "description": "Find out whether ROLL TO LOOKSMAX needs a server IP, how to join through Roblox or play with friends, and what to check if a lobby is full or won't load."
+        },
+        {
+          "label": "ROLL TO LOOKSMAX Title Crates",
+          "slug": "title-crate",
+          "description": "Learn how to claim and open Title Crates in ROLL TO LOOKSMAX, where equipped titles appear, and how titles differ from looks ranks, Mog FX, and other rewards."
+        },
+        {
+          "label": "ROLL TO LOOKSMAX How To Get Aura",
+          "slug": "aura",
+          "description": "Learn how to get Aura in ROLL TO LOOKSMAX from verified sources, tell Aura codes from item rewards, and check your balance after redeeming or spending Aura."
+        },
+        {
+          "label": "All ROLL TO LOOKSMAX Guides",
+          "slug": "guides",
+          "description": "Index of every ROLL TO LOOKSMAX Guides page."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How can I tell whether I opened a copy of the game?",
+      "answer": "A matching title alone is not enough. Roblox identifies the official experience by both its MOGGY! creator credit and the game number in the listing URL. If a page has the same title but a different game number, open the official Roblox link above instead."
+    },
+    {
+      "question": "Where can I check for working codes?",
+      "answer": "Start with the official Roblox description for code announcements, then try the code through the game's CODES menu. Check the terms before trying a code: the listing has advertised a Mog FX Crate offer specifically for group members. A listed reward does not mean the code still works."
+    },
+    {
+      "question": "Which guide should I read before trying a Mog Off?",
+      "answer": "The Mog Off guide is the place to look for help with challenges and finishers. A MOG OFF is a challenge against another player, while Mog FX are used as finishers. Start with how to challenge someone; figuring out which effect you want to use is a separate decision."
+    }
+  ],
+  "screenshots": [],
+  "sources": [
+    {
+      "url": "https://www.roblox.com/games/84986900845010",
+      "title": "[👑] ROLL TO LOOKSMAX",
+      "sourceType": "official"
+    },
+    {
+      "url": "https://rolltolooksmax.wiki/",
+      "title": "ROLL TO LOOKSMAX Wiki: Codes · Mog Off · Aura (Nov 2026)",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://roll-to-looksmax.wiki/",
+      "title": "ROLL TO LOOKSMAX Wiki – Codes, Ranks &amp; Rebirth",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://rolltolooksmaxwiki.wiki/",
+      "title": "ROLL TO LOOKSMAX Wiki",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://www.roblox.com/games/84986900845010",
+      "title": "ROLL TO LOOKSMAX Official Mechanics & Early-Bird Reference",
+      "sourceType": "guide"
+    }
+  ],
+  "lastReviewed": "2026-11-27"
+}
