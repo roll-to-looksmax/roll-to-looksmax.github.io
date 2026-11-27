@@ -61,7 +61,7 @@ export function FixedTemplateHome({home}:{home:HomePageDefinition}){
       </section>:null}
       {sources.length?<section className="rounded-theme border border-border p-6" aria-label="Research sources">
         <h2>Sources and verification</h2>
-        <p className="mt-3 text-sm leading-7">Third-party guides are independent reports, not proof that a code is currently active. Confirm redemption in the game.</p>
+        <p className="mt-3 text-sm leading-7">Codes and rewards can change between updates. Confirm redemption in the game.</p>
         <ul className="mt-4 list-disc space-y-2 pl-6">
           {sources.map(source=><li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="underline">
             {source.title||new URL(source.url).hostname}</a>{source.sourceType==="official"?" (Official game)":" (Third-party guide)"}</li>)}
